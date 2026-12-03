@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-community-marketing",
+  "skills": [
+    {
+      "folder": "community-marketing",
+      "name": "community-marketing",
+      "description": "Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, grow a Discord or Slack community, manage a forum or subreddit, build brand advocates, increase word-of-mouth, drive community-led growth, engage users post-signup, or turn customers into evangelists. Trigger phrases: \"build a community,\" \"community strategy,\" \"Discord community,\" \"Slack community,\" \"community-led growth,\" \"brand advocates,\" \"user community,\" \"forum strategy,\" \"community engagement,\" \"grow our community,\" \"ambassador program,\" \"community flywheel.\"",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "bytes": 9451,
+          "sha256": "fa15fb195c71bd91099919f5a736007362a2b7c0574ffb4692eb300f213bd22f"
+        },
+        {
+          "path": "references/community-models.md",
+          "bytes": 4046,
+          "sha256": "6da82069b761bc557803d497b091c60c0798f921fe9c81c45c45bc4d7d7240cd"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 9850,
+          "sha256": "93af6e03d5e67202364c8eb2316d7ed87a757c9a0aea7b59cce36683f6a387c9"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
